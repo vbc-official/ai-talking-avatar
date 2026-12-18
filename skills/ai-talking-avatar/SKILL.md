@@ -1,7 +1,7 @@
 ---
 name: ai-talking-avatar
 description: >-
-  Use when applying AI Talking Avatar: Script lip-sync presenter videos, gesture cues, framing, and natural teleprompter pacing. Xây dựng kịch bản và thông số video nhân vật ảo thuyết trình khớp khẩu hình tự nhiên.
+  Use when you need to script lip-sync presenter videos, gesture cues, framing, and natural teleprompter pacing | Kích hoạt khi cần xây dựng kịch bản và thông số video nhân vật ảo thuyết trình khớp khẩu hình tự nhiên.
 ---
 
 # AI Talking Avatar

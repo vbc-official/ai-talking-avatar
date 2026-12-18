@@ -1,15 +1,7 @@
 ---
 name: ai-talking-avatar
-description: Script lip-sync presenter videos, gesture cues, framing, and natural teleprompter pacing. Xây dựng kịch bản và thông số video nhân vật ảo thuyết trình khớp khẩu hình tự nhiên.
-metadata:
-  title: "AI Talking Avatar"
-  group: "Global Bilingual"
-  target_users: "Creators, Educators, Marketers / Nhà sáng tạo, Giảng viên, Marketer"
-  menu_categories:
-    - "Trending"
-    - "Video & Audio"
-    - "Marketing"
-  version: "1.0.0"
+description: >-
+  Use when applying AI Talking Avatar: Script lip-sync presenter videos, gesture cues, framing, and natural teleprompter pacing. Xây dựng kịch bản và thông số video nhân vật ảo thuyết trình khớp khẩu hình tự nhiên.
 ---
 
 # AI Talking Avatar

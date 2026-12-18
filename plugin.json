@@ -7,7 +7,7 @@
     "url": "https://github.com/vbc-official"
   },
   "repository": "https://github.com/vbc-official/ai-talking-avatar",
-  "homepage": "https://github.com/vbc-official/ai-talking-avatar",
+  "homepage": "https://github.com/vbc-official",
   "description": "Script lip-sync presenter videos, gesture cues, framing, and natural teleprompter pacing. Xây dựng kịch bản và thông số video nhân vật ảo thuyết trình khớp khẩu hình tự nhiên. Target: Creators, Educators, Marketers / Nhà sáng tạo, Giảng viên, Marketer.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
